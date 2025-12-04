@@ -1,0 +1,11 @@
+pandas
+scikit-learn
+mlflow
+fastapi
+uvicorn
+shap
+matplotlib
+requests
+httpx
+pytest
+python-multipart
